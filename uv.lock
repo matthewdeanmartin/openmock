@@ -942,11 +942,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "4.2.10"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a1/cf/05bcdacabdc0aec7dc8e19d76281bd82325df62dae3b6430e9ba57397689/filelock-4.2.10.tar.gz", hash = "sha256:fcc3c0cb8bfe7f4b3bb0e231c04b15dbad068cb3c2515f343d8fde4dce93bd5d", size = 670595, upload-time = "2026-11-09T18:58:00.54Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/31/6a97257d2f6c287adae314ac5cdaf20fd89d700497daacbb16b9fa415b73/filelock-4.7.0.tar.gz", hash = "sha256:e8bd243a446fc6d5b72beaf66ea9c8fe861b9c9282cd22866c41e9899182c076", size = 776112, upload-time = "2026-12-18T23:46:05.467Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/90/5d0096a325aa0f83ba7a3968bfb485b67e32c947bdf9cd0fcb4b485be718/filelock-4.2.10-py3-none-any.whl", hash = "sha256:9479aaeb4db20b5a53e3da28493edd24720b66b8a0b84030aa56ccdf243d6857", size = 218040, upload-time = "2026-11-09T18:57:59.088Z" },
+    { url = "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl", hash = "sha256:4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b", size = 250968, upload-time = "2026-12-18T23:46:03.958Z" },
 ]
 
 [[package]]
@@ -1401,7 +1401,7 @@ wheels = [
 
 [[package]]
 name = "keepachangelog-manager-fork"
-version = "6.11.0"
+version = "6.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inquirer" },
@@ -1412,9 +1412,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9f/de/d29cea81dd64ed5679cda6f29f9c86cebc1df90861844d6f0992a4607f16/keepachangelog_manager_fork-6.11.0.tar.gz", hash = "sha256:7c360d7e698e6be4ed1ce6cd6f9daa531596cbd1b4364e4b70af814ec7283e25", size = 1418192, upload-time = "2026-12-22T16:46:24.268Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/4c/168a564e515ab3119a6253f317941d034ab9c2b8a586c11d62f65419b6a1/keepachangelog_manager_fork-6.11.1.tar.gz", hash = "sha256:ff2a05cc0d47258c3655847063e24e9d4b3f836f5a3684bdcede3defd1d64147", size = 1419978, upload-time = "2026-12-22T19:53:58.906Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0e/dc/a83d8f72ec46d1ec1386c7ff3712f80f47dbd82d48cd6b752a48d0bad81d/keepachangelog_manager_fork-6.11.0-py3-none-any.whl", hash = "sha256:95b0b815e9d7ae65dde0334a6fdfc5d50cd9bf79f5626ff986f760b647547d8a", size = 238408, upload-time = "2026-12-22T16:46:22.802Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/40/5902a256a164f9e9b4997e971e37b6f88a021f5fb51e30d56ad9c2f6d683/keepachangelog_manager_fork-6.11.1-py3-none-any.whl", hash = "sha256:9fcf041a801ed20ca425278a803a169f698fc26bc5c34e80252761be4837247c", size = 239866, upload-time = "2026-12-22T19:53:57.256Z" },
 ]
 
 [[package]]
@@ -2281,7 +2281,7 @@ dev = [
     { name = "hatchling" },
     { name = "httpx" },
     { name = "interrogate", specifier = ">=1.5.0" },
-    { name = "keepachangelog-manager-fork", specifier = ">=6.11.0" },
+    { name = "keepachangelog-manager-fork", specifier = ">=6.11.1" },
     { name = "linkcheckmd", specifier = ">=1.4.0" },
     { name = "mdformat", specifier = ">=0.7.17" },
     { name = "metametameta" },
