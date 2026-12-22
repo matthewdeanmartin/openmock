@@ -178,19 +178,18 @@ this also runs as part of `scripts/check.py`.
 
 The workflows follow `keepachangelog-manager`:
 
-1. Push to main refreshes a GitHub draft release from Unreleased using `kaclm github-release`.
-2. Publishing that draft triggers `.github/workflows/publish_to_pypi.yml`.
-3. `kaclm release-bump` updates the changelog and `pyproject.toml`, pushes a release branch, and opens a PR.
-4. The build job checks out that branch, runs release checks, builds and validates distributions, then uploads artifacts.
-5. The publish job uploads those artifacts to PyPI with trusted publishing; merge the release PR after publication succeeds.
+1. Run **Prepare Release** from the Actions tab. It bumps the changelog and version
+   files on a branch, tests and builds it, then opens a pull request.
+2. Merge that pull request. **Create Draft Release** drafts a GitHub release for it.
+3. Publish the draft. That tags the bumped commit and runs `publish_to_pypi.yml`, which
+   uploads to PyPI.
 
-Publishing the draft is the release gate. The previous standalone manual PyPI
-workflow has been replaced; it did not manage the changelog or bump versions.
+If a release fails, do not bump again. Re-run the failed job, or merge a fix, run
+`uv run kaclm release-rollback --tag vX.Y.Z --retry --yes`, run
+**Create Draft Release**, and publish the same version.
+
 Repository Actions must be allowed to create PRs, and the existing PyPI trusted
 publisher must authorize `publish_to_pypi.yml` with the `pypi` environment.
-
-`uv run kaclm version --reference future` currently proposes **3.3.0** because
-Unreleased includes Added entries. No version has been bumped locally.
 
 ## Build the documentation and homepage
 

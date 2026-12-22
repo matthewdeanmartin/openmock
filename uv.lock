@@ -1401,7 +1401,7 @@ wheels = [
 
 [[package]]
 name = "keepachangelog-manager-fork"
-version = "6.10.1"
+version = "6.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inquirer" },
@@ -1412,9 +1412,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/e9/a4127d0473f22392829d958ea302b1d08cbf82c51cb01fe183090468e5b2/keepachangelog_manager_fork-6.10.1.tar.gz", hash = "sha256:49beb0519abf967f858d426b075d11a02e028c8302c49abd9b60419d9c91a845", size = 1380469, upload-time = "2026-10-14T02:32:22.179Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9f/de/d29cea81dd64ed5679cda6f29f9c86cebc1df90861844d6f0992a4607f16/keepachangelog_manager_fork-6.11.0.tar.gz", hash = "sha256:7c360d7e698e6be4ed1ce6cd6f9daa531596cbd1b4364e4b70af814ec7283e25", size = 1418192, upload-time = "2026-12-22T16:46:24.268Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/1f/56392e4bf05bcc1b7e7fb6b690f224ddd29fb2dc55a336e6935f97e5440a/keepachangelog_manager_fork-6.10.1-py3-none-any.whl", hash = "sha256:1721af756fa27ea39ffbdbd0f9ab4dbbdf034e773a7251b29855557852376858", size = 217233, upload-time = "2026-10-14T02:32:20.759Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/dc/a83d8f72ec46d1ec1386c7ff3712f80f47dbd82d48cd6b752a48d0bad81d/keepachangelog_manager_fork-6.11.0-py3-none-any.whl", hash = "sha256:95b0b815e9d7ae65dde0334a6fdfc5d50cd9bf79f5626ff986f760b647547d8a", size = 238408, upload-time = "2026-12-22T16:46:22.802Z" },
 ]
 
 [[package]]
@@ -2199,7 +2199,7 @@ wheels = [
 
 [[package]]
 name = "openmock"
-version = "3.2.0"
+version = "3.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
@@ -2281,7 +2281,7 @@ dev = [
     { name = "hatchling" },
     { name = "httpx" },
     { name = "interrogate", specifier = ">=1.5.0" },
-    { name = "keepachangelog-manager-fork", specifier = ">=6.10.1" },
+    { name = "keepachangelog-manager-fork", specifier = ">=6.11.0" },
     { name = "linkcheckmd", specifier = ">=1.4.0" },
     { name = "mdformat", specifier = ">=0.7.17" },
     { name = "metametameta" },

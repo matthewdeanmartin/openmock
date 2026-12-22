@@ -87,7 +87,7 @@ dev = [
     "bandit>=1.9.2",
     # publishing
     "hatchling",
-    "keepachangelog-manager-fork>=6.10.1",
+    "keepachangelog-manager-fork>=6.11.0",
 ]
 
 [build-system]

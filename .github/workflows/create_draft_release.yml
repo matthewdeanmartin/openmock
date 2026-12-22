@@ -2,7 +2,7 @@
 name: Create Draft Release
 
 concurrency:
-  group: changelog
+  group: draft-release
   cancel-in-progress: false
 
 on:
@@ -46,4 +46,5 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-        run: uv run kaclm github-release --repository "$REPO"
+        # Drafts only a version whose bump is merged, so every draft is safe to publish.
+        run: uv run kaclm github-release --repository "$REPO" --pending-only
