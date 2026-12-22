@@ -62,7 +62,7 @@ jobs:
           ABANDON: ${{ inputs.allow_unpublished && '--allow-unpublished' || '' }}
         run: >-
           uv run kaclm release-bump --version "$VERSION" --base main
-          --check-pypi openmock --no-skip-ci --github-output --yes $ABANDON
+          --check-pypi openmock --no-skip-ci --github-output --yes ${ABANDON:+"$ABANDON"}
 
   check:
     name: Check
