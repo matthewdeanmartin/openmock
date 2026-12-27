@@ -9,7 +9,7 @@ authors = [
 license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.11"
-keywords = ["opensearch", "opensearch-py", "mock", "mocking", "testing", "unit-testing", "test-double", "asyncio"]
+keywords = ["opensearch", "opensearch-py", "mocking", "test-double", "unit-testing", "asyncio"]
 classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
