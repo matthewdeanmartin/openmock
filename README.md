@@ -7,6 +7,8 @@ don't really have any input in choice of host and need to get work done.
 
 ![Libraries.io dependency status for latest release](https://img.shields.io/librariesio/release/pypi/openmock) [![Downloads](https://pepy.tech/badge/openmock/month)](https://pepy.tech/project/openmock/month)
 
+![Openmock Search Sandbox showing a JSON query for Compass and its matching document in the field-kit index](https://raw.githubusercontent.com/matthewdeanmartin/openmock/main/docs/images/search-sandbox.png)
+
 ## Installation
 
 ```shell
